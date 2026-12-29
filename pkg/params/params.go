@@ -16,13 +16,13 @@ func IsValidBranchName(branchName string) bool {
 	return matched
 }
 
-// ValidateParamKey checks if the parameter is valid key and returns a boolean.
+// ValidateParamKey checks if the parameter is a valid key and returns a boolean.
 func ValidateParamKey(key string) bool {
 	matched, _ := regexp.MatchString(`^\w+[a-zA-Z0-9\\;,*/_.-]*`, key)
 	return matched
 }
 
-// ValidateParamValue checks if the parameter is valid value and returns a boolean.
+// ValidateParamValue checks if the parameter is a valid value and returns a boolean.
 func ValidateParamValue(value string) bool {
 	matched, _ := regexp.MatchString(`^[a-zA-Z0-9\\;,*/@:_.-]*$`, value)
 	return matched

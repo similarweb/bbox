@@ -120,10 +120,10 @@ The multi-trigger command is used to trigger multiple TeamCity builds simultaneo
 go run main.go multi-trigger \
     --teamcity-username "<Username>" \
     --teamcity-password '<Password>' \
-    --build-params-combination "myBuildId;master;true;env=production&logLevel=verbose"
-    --build-params-combination "buildID123;develop;false;env=staging&debug=true>"
-    --build-params-combination "buildID;feature-branch;true;env=testing&ogLevel=info>"
-    --artifacts-path "./artifacts" \
+    --build-params-combination "myBuildId;master;true;env=production&logLevel=verbose" \
+    --build-params-combination "buildID123;develop;false;env=staging&debug=true" \
+    --build-params-combination "buildID;feature-branch;true;env=testing&logLevel=info" \
+    --artifacts-path "./artifacts"
 ```
 
 ### Clean Command
@@ -251,7 +251,7 @@ Generate the autocompletion script for powershell.
 
 #### Usage
 
-`go run bbox completion fish [flags]`
+`go run bbox completion powershell [flags]`
 
 #### Loading Completions
 

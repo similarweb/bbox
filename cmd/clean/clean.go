@@ -8,7 +8,7 @@ var clearCmdName = "clean"
 
 var Cmd = &cobra.Command{
 	Use:   clearCmdName,
-	Short: "Clean an unused or unwanted resources",
+	Short: "Clean unused or unwanted resources",
 	Run: func(cmd *cobra.Command, args []string) {
 	},
 }

@@ -154,7 +154,7 @@ func (vcs *VcsRootsService) DoesVcsRootHaveInstance(vcsRootID string) (bool, err
 		return false, fmt.Errorf("error decoding response body: %w", err)
 	}
 
-	return instancesResponse.Count == 0, nil // if count is 0, then VCS Root has 0 uses as a instances
+	return instancesResponse.Count == 0, nil // if count is 0, then VCS Root has 0 uses as instances
 }
 
 // DeleteVcsRoot removes a VCS Root by its ID.
