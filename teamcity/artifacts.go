@@ -79,7 +79,7 @@ func (as *ArtifactsService) GetArtifactChildren(buildID int) (types.ArtifactChil
 	return artifactChildren, nil
 }
 
-// GetArtifactContentByPath GetArtifactContent returns the content of an artifact.
+// GetArtifactContentByPath returns the content of an artifact.
 func (as *ArtifactsService) GetArtifactContentByPath(path string) ([]byte, error) {
 	req, err := as.client.NewRequestWrapper("GET", path, nil)
 	if err != nil {

@@ -22,7 +22,7 @@ var (
 var Cmd = &cobra.Command{
 	Use:   multiTriggerCmdName,
 	Short: "Multi-trigger a TeamCity Build",
-	Long:  `"Multi-trigger a TeamCity Build",`,
+	Long:  "Multi-trigger a TeamCity Build",
 	Run: func(cmd *cobra.Command, args []string) {
 		teamcityUsername, _ := cmd.Root().PersistentFlags().GetString("teamcity-username")
 		teamcityPassword, _ := cmd.Root().PersistentFlags().GetString("teamcity-password")
